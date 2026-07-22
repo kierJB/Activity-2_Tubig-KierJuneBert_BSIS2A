@@ -8,6 +8,7 @@
 <body>
     
     <?php
+        
         $me = ["name" => "kier June Bert Tubig", "age" => "19", "address" => "Sulipan, Apalit, Pampanga"];
         echo "<h1>MY BIO-DATA</h1>";
         echo "<b>Name: </b><i>";
@@ -20,7 +21,21 @@
         echo $me["address"];
         echo "<br><br>";    
         print "I am $me[name],". " and ". " I am $me[age]". " Years  Old,". " I'm From $me[address]";
+
+        $txt = "PHP";
+        echo "<br>";
+        print "I love ". $txt . " weh";
+        echo "<br><br>";
+
+        echo '<button onclick="clickMe()">Click me</button>';
+        echo  "<Script>
+        function clickMe(){
+            alert ('HELLO WORLD');
+        }
+        </Script";
+        
     ?>
 
+    
 </body>
 </html>
